@@ -8,22 +8,21 @@
 <meta property="og:title" content="마음그림 AI">
 <meta property="og:description" content="아이의 마음을 그림으로, 부모의 이해를 대화로">
 <meta property="og:image" content="assets/img/logo.png">
-<meta name="theme-color" content="#FFF8F2">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="head">
-  <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-controls="drawer" aria-expanded="false" data-open><span></span></button>
-  <a class="logo" href="./" aria-label="마음그림 AI 처음으로"><img src="assets/img/wordmark.png" alt="마음그림 AI" width="485" height="96"></a>
-  <nav class="head-links" aria-label="주 메뉴">
+<header class="hd">
+  <a class="logo" href="./" aria-label="마음그림 AI 처음으로"><img src="assets/img/wordmark.png" alt="마음그림 AI" width="488" height="109"></a>
+  <nav aria-label="주 메뉴">
+    <a href="./">마음그림 소개</a>
     <a href="service.html" aria-current="page">서비스 소개</a>
     <a href="join.html">체험 및 참여</a>
   </nav>
+  <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-controls="drawer" aria-expanded="false" data-open><span></span></button>
 </header>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="메뉴">
   <button class="close" type="button" aria-label="메뉴 닫기">×</button>
@@ -32,112 +31,100 @@
     <a href="service.html" aria-current="page">서비스 소개</a>
     <a href="join.html">체험 및 참여</a>
   </nav>
-  <div class="sub-links">
+  <div class="sub">
     <a href="https://chany-studio.github.io/maeumgrim/book/">그림책 영상</a>
     <a href="https://chany-studio.github.io/maeumgrim/demo/">시연 영상</a>
     <a href="https://chany-studio.github.io/maeumgrim/app/">체험 화면 · 그림책 AR</a>
     <a href="https://chany-studio.github.io/maeumgrim/books/">마음별 추천 그림책</a>
   </div>
 </div>
-
 <main>
-  <section class="hero short">
-    <h1>그림책에서 시작해<br>부모와의 대화로</h1>
-    <p class="sub">도토리를 두고 다툰 포포와 다람이가 루미의 도움으로 화해하는 그림책 《포포의 마음색 일기》에서 출발합니다.</p>
-    <a class="pill" href="join.html">체험해 보기</a>
-    <div class="scene">
-<svg class="land" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <path d="M0 330 C 260 300 480 318 720 312 C 960 306 1190 296 1440 322 L1440 520 L0 520Z" fill="#E6F0E0"/>
-  <path d="M0 236 C 120 250 260 290 380 300 C 500 350 600 380 690 392 L 690 520 L0 520Z" fill="#D3E7C6"/>
-  <path d="M1440 196 C 1320 214 1180 262 1060 300 C 940 350 840 380 750 392 L 750 520 L1440 520Z" fill="#D3E7C6"/>
-  <path d="M0 300 C 200 330 420 400 640 440 L 640 520 L 0 520Z" fill="#BFDCB0"/>
-  <path d="M1440 300 C 1240 330 1020 400 800 440 L 800 520 L 1440 520Z" fill="#BFDCB0"/>
-  <path d="M698 318 L742 318 C 820 380 930 450 1060 520 L380 520 C 510 450 620 380 698 318Z" fill="#FCF4E8"/>
-  <path d="M698 318 C 640 380 560 440 470 520" stroke="#EADBC6" stroke-width="2" fill="none"/>
-  <path d="M742 318 C 800 380 880 440 970 520" stroke="#EADBC6" stroke-width="2" fill="none"/>
-  <g fill="#8DC4AE"><circle cx="560" cy="336" r="18"/><circle cx="880" cy="336" r="18"/><circle cx="430" cy="300" r="30"/><circle cx="1010" cy="300" r="30"/><circle cx="150" cy="252" r="42"/><circle cx="1300" cy="226" r="48"/></g>
-  <g fill="#6FAE98"><circle cx="575" cy="346" r="12"/><circle cx="865" cy="346" r="12"/><circle cx="450" cy="314" r="20"/><circle cx="990" cy="314" r="20"/><circle cx="176" cy="270" r="28"/><circle cx="1272" cy="246" r="30"/></g>
-  <g stroke="#B08A68" stroke-width="3" stroke-linecap="round"><path d="M567 352v14"/><path d="M873 352v14"/><path d="M440 326v24"/><path d="M1000 326v24"/><path d="M162 290v34"/><path d="M1286 272v38"/></g>
-  <g fill="#F2A7B9"><circle cx="300" cy="430" r="5"/><circle cx="356" cy="468" r="5"/><circle cx="96" cy="400" r="5"/><circle cx="1120" cy="450" r="5"/><circle cx="1350" cy="412" r="5"/><circle cx="610" cy="402" r="4"/></g>
-  <g fill="#F5CF72"><circle cx="250" cy="470" r="5"/><circle cx="150" cy="452" r="5"/><circle cx="1180" cy="480" r="5"/><circle cx="1290" cy="458" r="5"/><circle cx="840" cy="404" r="4"/></g>
-  <g fill="none" stroke="#7DB89F" stroke-width="2" stroke-linecap="round"><path d="M500 470c4-10 8-14 14-16"/><path d="M930 476c-4-10-8-14-14-16"/><path d="M60 486c4-10 8-14 14-16"/><path d="M1380 488c-4-10-8-14-14-16"/></g>
+<div class="tint">
+  <section class="hero">
+  <svg class="deco arc" viewBox="0 0 1920 888" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A9DACB" stop-opacity="0"/><stop offset=".3" stop-color="#A9DACB"/><stop offset="1" stop-color="#C4E3AE"/></linearGradient>
+    <linearGradient id="gb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE3D6"/><stop offset="1" stop-color="#BFE3D6" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M1330 -60 C1480 30 1610 160 1680 300" fill="none" stroke="url(#ga)" stroke-width="64" stroke-linecap="round"/>
+  <path d="M-80 330 C 120 470 360 600 700 660" fill="none" stroke="url(#gb)" stroke-width="70" stroke-linecap="round"/>
 </svg>
-
-<img class="ch" src="assets/img/chars/p13_15.webp" alt="책상에 앉아 그림을 그리는 포포" style="left:6%;bottom:30px;height:210px">
-<img class="ch m-hide" src="assets/img/chars/p08_9.webp" alt="날아가는 루미" style="left:25%;bottom:190px;height:96px">
-<img class="ch m-hide" src="assets/img/chars/tori.webp" alt="손을 흔드는 토리" style="right:25%;bottom:34px;height:190px">
-<img class="ch" src="assets/img/chars/p15_17.webp" alt="마음색 일기장을 펼친 포포" style="right:6%;bottom:30px;height:210px">
+<div class="deco blob b1"></div><div class="deco blob b2"></div>
+    <h1>그림책에서 시작해<br><span class="gt caret">부모와의 대화로</span></h1>
+    <p class="sub">《포포의 마음색 일기》를 함께 읽는 데서 출발해, 아이의 그림과 이야기가 부모와의 대화로 이어집니다.</p>
+    <p class="keys">그림책 · 마음색 · AI 대화 · AR · 부모코칭</p>
+  </section>
+  <section class="mosaic">
+    <div class="grid" aria-hidden="true"><div class="colm"><img src="assets/img/book/p01.webp" alt="" loading="lazy"><img src="assets/img/book/p05.webp" alt="" loading="lazy"><img src="assets/img/book/p09.webp" alt="" loading="lazy"><img src="assets/img/book/p13.webp" alt="" loading="lazy"><img src="assets/img/book/p02.webp" alt="" loading="lazy"></div><div class="colm"><img src="assets/img/book/p03.webp" alt="" loading="lazy"><img src="assets/img/book/p07.webp" alt="" loading="lazy"><img src="assets/img/book/p11.webp" alt="" loading="lazy"><img src="assets/img/book/p15.webp" alt="" loading="lazy"><img src="assets/img/book/p04.webp" alt="" loading="lazy"></div><div class="colm"><img src="assets/img/book/p02.webp" alt="" loading="lazy"><img src="assets/img/book/p06.webp" alt="" loading="lazy"><img src="assets/img/book/p10.webp" alt="" loading="lazy"><img src="assets/img/book/p14.webp" alt="" loading="lazy"><img src="assets/img/book/p08.webp" alt="" loading="lazy"></div><div class="colm"><img src="assets/img/book/p04.webp" alt="" loading="lazy"><img src="assets/img/book/p08.webp" alt="" loading="lazy"><img src="assets/img/book/p12.webp" alt="" loading="lazy"><img src="assets/img/book/p16.webp" alt="" loading="lazy"><img src="assets/img/book/p06.webp" alt="" loading="lazy"></div></div>
+    <div class="say"><h2>도토리를 둘러싼<br><span class="gt">포포와 다람이</span>의<br>마음 이야기</h2><p>도토리를 두고 다툰 포포와 다람이가 루미의 도움으로 서로의 마음을 알고 화해하는 그림책입니다. 아이는 이야기 속 기쁨, 화남, 서운함, 이해와 공감을 만나며 자기 마음을 꺼내 봅니다.</p></div>
+  </section>
+  <section class="feature">
+    <div class="card chars"><img src="assets/img/chars/p10_11.webp" alt="벌새 루미"><img src="assets/img/chars/tori.webp" alt="나무 로봇 토리"></div>
+    <div><p class="eyebrow">그림책 · 마음색 · AI 대화 · 부모코칭</p><h2><span class="gt">그림책에서 시작해</span><br>부모와의 대화로 이어집니다.</h2><p>루미와 그림책을 읽고, 토리와 마음색 그림을 그리고, 아이의 그림과 이야기가 기록으로 남아 부모와의 대화로 이어집니다. 아래 여섯 단계로 살펴보세요.</p></div>
+  </section>
 </div>
-  </section>
-
-  <section class="sec white">
-    <h2>여섯 단계로 이어집니다</h2>
-    <div class="cols">
-      <div class="col"><div class="art"><img src="assets/img/chars/p02_1.webp" alt="포포" loading="lazy"></div><span class="step">STEP 1</span><h3>그림책으로 마음 만나기</h3><p>루미와 함께 《포포의 마음색 일기》를 읽고 기쁨, 화남, 서운함, 서로를 이해하는 마음을 이야기합니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p07_lumi.webp" alt="루미" loading="lazy"></div><span class="step">STEP 2</span><h3>나의 마음 이야기하기</h3><span class="say">“너도 포포처럼 속상했던 적이 있니?”</span><p>아이는 자기 경험을 자유롭게 이야기합니다. 정해진 답을 바라지 않고 아이의 말을 그대로 존중합니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p13_15.webp" alt="그림 그리는 포포" loading="lazy"></div><span class="step">STEP 3</span><h3>마음색 그림 그리기</h3><span class="say">“오늘 네 마음은 무슨 색이야?”</span><p>아이는 떠오르는 색을 골라 하트를 색칠하거나 겪은 일을 자유롭게 그립니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p15_17.webp" alt="일기장을 펼친 포포" loading="lazy"></div><span class="step">STEP 4</span><h3>마음그림 기록하기</h3><p>그림, 고른 마음색, 그림 제목, 아이가 들려준 이야기와 목소리를 하나의 마음그림 일기로 남깁니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p12_13.webp" alt="웃는 포포" loading="lazy"></div><span class="step">STEP 5</span><h3>부모와 마음 나누기</h3><span class="say">“그때 많이 속상했구나.”</span><p>부모는 아이의 기록과 대화 TIP을 보고, 아이의 표현에서 출발해 공감하며 대화합니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p08_9.webp" alt="날아가는 루미" loading="lazy"></div><span class="step">STEP 6</span><h3>AR로 이야기 넓히기</h3><p>휴대폰 카메라로 그림책을 비추면 그 쪽 캐릭터가 종이 위로 나타납니다. 아이 그림을 움직이게 하는 기능은 개발하고 있습니다.</p></div>
-    </div>
-  </section>
-
-  <section class="quote">
-    <p>색마다 정해진 뜻은 없습니다.<br>왜 그 색을 골랐는지는 아이의 말로 듣습니다.</p>
-  </section>
-
-  <section class="sec white">
-    <h2>가정과 유아교육기관에서<br>함께 씁니다</h2>
-    <div class="cols">
-      <div class="col"><div class="art"><img src="assets/img/chars/p07_popo.webp" alt="포포" loading="lazy"></div><h3>가정용 마음그림 활동</h3><p>그림책, 감정카드, 미술재료, 활동지로 부모와 아이가 함께 마음을 표현하고 이야기합니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p04_3.webp" alt="다람이" loading="lazy"></div><h3>유아교육기관용 활동</h3><p>교사는 그림책과 융판자료, 감정카드, 미술활동으로 유아들과 감정을 이해하고 표현하는 활동을 진행합니다.</p></div>
-      <div class="col"><div class="art"><img src="assets/img/chars/p11_12.webp" alt="목걸이를 든 다람이" loading="lazy"></div><h3>부모코칭 지원</h3><p>아이의 그림과 이야기를 바탕으로, 부모가 아이의 감정을 이해하고 공감하는 대화를 이어 가도록 돕습니다.</p></div>
-    </div>
-  </section>
-
-  <section class="sec cream" id="features">
-    <h2>개발 중인 주요 기능</h2>
-    <p class="lead">시제품을 만들고 현장에서 확인하고 있습니다. 기능은 개발 단계에 맞춰 차례로 선보입니다.</p>
-    <div class="legend">
-      <span><span class="chip real">체험 가능</span>지금 써 볼 수 있어요</span>
-      <span><span class="chip demo">시연 예시</span>정해 둔 순서로 보여 주는 화면이에요</span>
-      <span><span class="chip dev">개발 중</span>만들고 있어요</span>
-    </div>
-    <div class="list">
-      <div class="row"><div><b>그림책 영상 · QR</b><span class="d">《포포의 마음색 일기》를 그림 애니메이션과 낭독으로 봅니다.</span></div><span class="chip real">체험 가능</span></div>
-      <div class="row"><div><b>그림책 AR</b><span class="d">휴대폰 카메라로 그림책 16쪽 어디든 비추면 그 쪽 캐릭터가 나타납니다.</span></div><span class="chip real">체험 가능</span></div>
-      <div class="row"><div><b>루미·토리와의 감정 대화</b><span class="d">미리 정해 둔 질문 순서로 진행하는 시연 화면입니다. 실시간 AI 대화는 개발하고 있습니다.</span></div><span class="chip demo">시연 예시</span></div>
-      <div class="row"><div><b>부모용 마음그림 일기와 대화 TIP</b><span class="d">기록 화면의 예시입니다. 실제로 저장하거나 보내지는 않습니다.</span></div><span class="chip demo">시연 예시</span></div>
-      <div class="row"><div><b>아이의 마음그림 · 음성 기록</b><span class="d">그림과 목소리를 저장해 부모에게 전하는 기능입니다.</span></div><span class="chip dev">개발 중</span></div>
-      <div class="row"><div><b>아이 그림 AR</b><span class="d">아이가 그린 그림을 움직이는 영상으로 바꾸는 기능입니다.</span></div><span class="chip dev">개발 중</span></div>
-      <div class="row"><div><b>가정·유아교육기관용 활동자료</b><span class="d">감정카드, 활동지, 융판자료, 교사용 지도서 등을 준비하고 있습니다.</span></div><span class="chip dev">개발 중</span></div>
-    </div>
-  </section>
-
-  <section class="sec white" id="survey">
-    <h2>부모와 전문가가<br>확인해 준 필요성</h2>
-    <p class="lead">유아교육 전문가 86명과 학부모 433명, 모두 519명이 응답했습니다.</p>
-    <div class="stats">
-      <div class="stat"><strong>88.9%</strong><span>그림 표현이 정서 발달에 도움이 된다</span></div>
-      <div class="stat"><strong>92.2%</strong><span>그림책을 읽은 뒤 그림으로 표현하는 활동이 도움이 된다</span></div>
-      <div class="stat"><strong>71.6%</strong><span>마음그림 AI 서비스를 이용할 의향이 있다</span></div>
-      <div class="stat"><strong>79.5%</strong><span>지자체·교육청이 지원하면 이용할 의향이 있다</span></div>
-    </div>
-    <p class="source">출처: 마음그림 AI 자체 설문조사 (응답 519명 · 전문가 86명, 학부모 433명)</p>
-  </section>
-</main>
-
-<footer class="foot">
-  <div>
-    <img class="wm" src="assets/img/wordmark.png" alt="마음그림 AI" width="485" height="96">
-    운영 영유아교육개발 리한 · 유아교육 · 그림책 · 미술교육 · AI 기반 부모코칭<br>
-    2026 모두의 창업 시제품 · 문의 연락처는 확인 후 게시합니다.
+<section class="white">
+  <nav class="toc" aria-label="이 구간 목차"><ol><li><a href="#s1" class="on">그림책으로<br>마음 만나기</a></li><li><a href="#s2">나의 마음<br>이야기하기</a></li><li><a href="#s3">마음색<br>그림 그리기</a></li><li><a href="#s4">마음그림<br>기록하기</a></li><li><a href="#s5">부모와<br>마음 나누기</a></li><li><a href="#s6">AR로 이야기<br>넓히기</a></li></ol></nav>
+  <p class="eyebrow-c">마음그림 AI 서비스</p>
+  <h2>그림책에서 부모와의 대화까지<br><span class="gt">여섯 단계</span>로 이어집니다</h2>
+  <div class="panels"><article class="panel" id="s1"><div><p class="tag">STEP 01</p><h3>그림책으로<br>마음 만나기</h3><p>루미와 함께 《포포의 마음색 일기》를 읽습니다. 포포와 다람이의 갈등과 화해를 보며 기쁨, 화남, 서운함, 이해와 공감의 감정을 이야기합니다.</p></div><div class="pic"><img src="assets/img/book/p02.webp" alt="그림책 2쪽" loading="lazy"><img src="assets/img/book/p03.webp" alt="그림책 3쪽" loading="lazy"></div></article><article class="panel" id="s2"><div><p class="tag">STEP 02</p><h3>나의 마음<br>이야기하기</h3><span class="q">“너도 포포처럼 속상했던 적이 있니?”</span><p>아이는 자기 경험을 자유롭게 이야기합니다. 정해진 답을 요구하지 않고 아이의 말을 존중합니다.</p></div><div class="pic"><img src="assets/img/book/p07.webp" alt="그림책 7쪽" loading="lazy"><img src="assets/img/book/p09.webp" alt="그림책 9쪽" loading="lazy"></div></article><article class="panel" id="s3"><div><p class="tag">STEP 03</p><h3>마음색<br>그림 그리기</h3><span class="q">“오늘 네 마음은 무슨 색이야?”</span><p>아이는 마음에 떠오르는 색을 골라 그림으로 표현합니다. 하트를 색칠해도 좋고, 겪은 일을 자유롭게 그려도 좋습니다. 색마다 정해진 뜻은 없으며, 왜 그 색을 골랐는지는 아이의 말로 듣습니다.</p></div><div class="pic"><img src="assets/img/book/p13.webp" alt="그림책 13쪽" loading="lazy"><img src="assets/img/book/p15.webp" alt="그림책 15쪽" loading="lazy"></div></article><article class="panel" id="s4"><div><p class="tag">STEP 04</p><h3>마음그림<br>기록하기</h3><p>아이의 그림, 고른 마음색, 그림 제목, 아이가 직접 들려준 이야기와 목소리를 하나의 마음그림 일기로 남깁니다.</p></div><div class="pic"><img src="assets/img/book/p15.webp" alt="그림책 15쪽" loading="lazy"><img src="assets/img/book/p14.webp" alt="그림책 14쪽" loading="lazy"></div></article><article class="panel" id="s5"><div><p class="tag">STEP 05</p><h3>부모와<br>마음 나누기</h3><span class="q">“그때 많이 속상했구나.”</span><span class="q">“엄마가 어떻게 해 주었으면 좋았을까?”</span><p>부모는 아이의 마음그림 기록과 대화 TIP을 확인합니다. 아이의 표현을 바탕으로 공감하고 대화하는 방법을 제안합니다.</p></div><div class="pic"><img src="assets/img/book/p11.webp" alt="그림책 11쪽" loading="lazy"><img src="assets/img/book/p12.webp" alt="그림책 12쪽" loading="lazy"></div></article><article class="panel" id="s6"><div><p class="tag">STEP 06</p><h3>AR로 그림 속<br>이야기 넓히기</h3><p>휴대폰 카메라로 그림책을 비추면 그 쪽의 캐릭터가 종이 위로 나타나는 그림책 AR을 체험할 수 있습니다. 아이가 그린 그림을 움직이게 하는 기능은 개발하고 있습니다.</p><a class="btn" href="join.html">체험해 보기</a></div><div class="pic"><img src="assets/img/book/p08.webp" alt="그림책 8쪽" loading="lazy"><img src="assets/img/book/p10.webp" alt="그림책 10쪽" loading="lazy"></div></article></div>
+</section>
+<section class="band">
+  <div class="lead"><p class="eyebrow">가정과 유아교육기관에서</p><h2 class="gt">함께 쓰는<br>마음그림 활동</h2></div>
+  <img class="obj" src="assets/img/book/p13.webp" alt="" aria-hidden="true">
+  <div class="gcard c1"><h3>가정</h3><img class="ic" src="assets/img/chars/p07_popo.webp" alt="포포"><p class="d">부모와 아이가<br>함께 마음을 표현하고<br>이야기합니다</p><ul><li>그림책 · 감정카드</li><li>미술재료 · 활동지</li><li>부모코칭 지원</li></ul></div>
+  <div class="gcard c2"><h3>유아교육기관</h3><img class="ic" src="assets/img/chars/p04_3.webp" alt="다람이"><p class="d">교사와 유아가<br>감정을 이해하고<br>표현합니다</p><ul><li>그림책 · 융판자료</li><li>감정카드 · 미술활동</li></ul></div>
+</section>
+<section class="white">
+  
+  <p class="eyebrow-c">시제품 개발 현황</p>
+  <h2>실제로 되는 것과<br><span class="gt">개발 중인 기능</span></h2><p class="lead">시제품을 만들고 현장에서 확인하고 있습니다. 기능은 개발 단계에 맞춰 차례로 선보입니다.</p><div class="legend"><span><span class="chip real">체험 가능</span>지금 써 볼 수 있어요</span><span><span class="chip demo">시연 예시</span>정해 둔 순서로 보여 주는 화면이에요</span><span><span class="chip dev">개발 중</span>만들고 있어요</span></div>
+  <div class="panels"><article class="panel list" id="features"><ul class="rows">
+      <li><div><b>그림책 영상 · QR</b><span class="d">《포포의 마음색 일기》를 그림 애니메이션과 낭독으로 봅니다.</span></div><span class="chip real">체험 가능</span></li>
+      <li><div><b>그림책 AR</b><span class="d">휴대폰 카메라로 그림책 16쪽 어디든 비추면 그 쪽 캐릭터가 나타납니다.</span></div><span class="chip real">체험 가능</span></li>
+      <li><div><b>루미·토리와의 감정 대화</b><span class="d">미리 정해 둔 질문 순서로 진행하는 시연 화면입니다. 실시간 AI 대화는 개발하고 있습니다.</span></div><span class="chip demo">시연 예시</span></li>
+      <li><div><b>부모용 마음그림 일기와 대화 TIP</b><span class="d">기록 화면의 예시입니다. 실제로 저장하거나 보내지는 않습니다.</span></div><span class="chip demo">시연 예시</span></li>
+      <li><div><b>아이의 마음그림 · 음성 기록</b><span class="d">그림과 목소리를 저장해 부모에게 전하는 기능입니다.</span></div><span class="chip dev">개발 중</span></li>
+      <li><div><b>아이 그림 AR</b><span class="d">아이가 그린 그림을 움직이는 영상으로 바꾸는 기능입니다.</span></div><span class="chip dev">개발 중</span></li>
+      <li><div><b>가정·유아교육기관용 활동자료</b><span class="d">감정카드, 활동지, 융판자료, 교사용 지도서 등을 준비하고 있습니다.</span></div><span class="chip dev">개발 중</span></li>
+    </ul></article></div>
+</section>
+<section class="white" id="survey" style="background:var(--tint)">
+  <p class="eyebrow-c">설문조사 결과</p>
+  <h2>부모와 전문가가 확인한<br><span class="gt">마음그림 AI의 필요성</span></h2>
+  <p class="lead">유아교육 전문가 86명과 학부모 433명, 모두 519명이 응답했습니다.</p>
+  <div class="stats">
+    <div class="stat"><strong class="gt">88.9%</strong><span>그림 표현이 정서 발달에 도움이 된다</span></div>
+    <div class="stat"><strong class="gt">92.2%</strong><span>그림책을 읽은 뒤 그림으로 표현하는 활동이 도움이 된다</span></div>
+    <div class="stat"><strong class="gt">71.6%</strong><span>마음그림 AI 서비스를 이용할 의향이 있다</span></div>
+    <div class="stat"><strong class="gt">79.5%</strong><span>지자체·교육청이 지원하면 이용할 의향이 있다</span></div>
   </div>
-  <nav aria-label="바닥 메뉴">
-    <a href="./">마음그림 소개</a>
-    <a href="service.html">서비스 소개</a>
-    <a href="join.html">체험 및 참여</a>
-  </nav>
+  <p class="source">출처: 마음그림 AI 자체 설문조사 (응답 519명 · 전문가 86명, 학부모 433명)</p>
+</section>
+<section class="cta">
+  <span class="spark" style="left:62%;top:22%;width:14px;height:14px"></span>
+  <span class="spark" style="left:60%;top:30%;width:8px;height:8px"></span>
+  <span class="spark" style="left:83%;top:16%;width:20px;height:20px"></span>
+  <div class="in"><p class="eyebrow">마음그림 AI 체험</p><h2>그림책 영상과 AR을<br>직접 만나 보세요</h2><a class="btn line" href="join.html">체험 및 참여 보기</a></div>
+  <img class="obj" src="assets/img/chars/p15_17.webp" alt="" aria-hidden="true">
+</section></main>
+<footer class="ft">
+  <div class="top">
+    <nav aria-label="바닥 메뉴">
+      <a href="./">마음그림 소개</a>
+      <a href="service.html">서비스 소개</a>
+      <a href="join.html">체험 및 참여</a>
+    </nav>
+    <a href="join.html#contact">참여 및 협력 문의</a>
+  </div>
+  <div class="bot">
+    <img src="assets/img/wordmark.png" alt="마음그림 AI" width="488" height="109">
+    <div>
+      운영 영유아교육개발 리한 &nbsp;|&nbsp; 유아교육 · 그림책 · 미술교육 · AI 기반 부모코칭<br>
+      이메일 · 연락처는 확인 후 게시합니다.
+      <small>2026 모두의 창업 시제품 · 마음그림 AI</small>
+    </div>
+  </div>
 </footer>
 <script src="assets/site.js"></script>
 </body>
