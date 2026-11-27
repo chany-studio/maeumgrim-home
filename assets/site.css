@@ -137,8 +137,14 @@ h1,h2,h3{color:var(--ink);font-weight:700;letter-spacing:-.025em}
 /* 숫자 */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(24 * var(--u));width:calc(1481 * var(--u));margin:calc(70 * var(--u)) auto 0}
 .stat{border-radius:calc(32 * var(--u));background:#fff;box-shadow:0 calc(16 * var(--u)) calc(50 * var(--u)) rgba(17,60,50,.08);padding:calc(48 * var(--u)) calc(36 * var(--u));text-align:left}
-.stat strong{display:block;font-size:calc(64 * var(--u));line-height:1.1;font-weight:800}
-.stat span{display:block;margin-top:calc(16 * var(--u));font-size:max(14px,calc(20 * var(--u)));color:#444}
+.stat strong{display:block;margin-top:calc(14 * var(--u));font-size:calc(48 * var(--u));line-height:1.15;font-weight:800;letter-spacing:-.03em}
+.stat span{display:block;font-size:max(14px,calc(20 * var(--u)));color:#444}
+.stat .k{font-weight:700;color:var(--ink)}
+.stat .k em{font-style:normal;font-weight:500;color:#888;font-size:.8em;margin-left:.3em;white-space:nowrap}
+.stat .r{margin-top:calc(18 * var(--u));padding-top:calc(16 * var(--u));border-top:1px solid #EDF1EE;font-size:max(13px,calc(18 * var(--u)));color:#666}
+.total{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:calc(14 * var(--u)) calc(56 * var(--u));width:calc(1481 * var(--u));margin:calc(24 * var(--u)) auto 0;padding:calc(30 * var(--u)) calc(40 * var(--u));border-radius:calc(32 * var(--u));background:var(--grad);color:#fff;font-size:max(15px,calc(22 * var(--u)))}
+.total b{font-weight:700}
+.total strong{font-size:max(18px,calc(30 * var(--u)));font-weight:800;margin-left:calc(8 * var(--u))}
 .source{margin-top:calc(36 * var(--u));font-size:max(12px,calc(16 * var(--u)));color:#999}
 
 /* ── 진한 그라데이션 띠 (높이 400) ── */
@@ -231,8 +237,11 @@ h1,h2,h3{color:var(--ink);font-weight:700;letter-spacing:-.025em}
   .chip{font-size:12px;padding:6px 10px}
   .stats{width:100%;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
   .stat{border-radius:18px;padding:22px 18px}
-  .stat strong{font-size:34px}
+  .stat strong{font-size:min(26px,6.6vw);margin-top:8px}
   .stat span{font-size:14px}
+  .stat .r{font-size:13px;margin-top:12px;padding-top:10px}
+  .total{width:100%;flex-direction:column;gap:6px;border-radius:18px;padding:20px;font-size:15px}
+  .total strong{font-size:20px}
   .source{font-size:13px}
   .cta{height:auto;padding:60px 20px 200px}
   .cta .in{position:static}
