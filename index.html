@@ -8,149 +8,129 @@
 <meta property="og:title" content="마음그림 AI">
 <meta property="og:description" content="아이의 마음을 그림으로, 부모의 이해를 대화로">
 <meta property="og:image" content="assets/img/logo.png">
-<meta name="theme-color" content="#175F56">
+<meta name="theme-color" content="#FFF8F2">
 <link rel="icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="icons/icon-192.png" alt="">마음그림 AI</a>
-    <nav class="nav" aria-label="주 메뉴">
-      <a href="./" aria-current="page">마음그림 소개</a>
-      <a href="service.html">서비스 소개</a>
-      <a href="join.html">체험 및 참여</a>
-    </nav>
-  </div>
+<header class="head">
+  <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-controls="drawer" aria-expanded="false" data-open><span></span></button>
+  <a class="logo" href="./" aria-label="마음그림 AI 처음으로"><img src="assets/img/wordmark.png" alt="마음그림 AI" width="485" height="96"></a>
+  <nav class="head-links" aria-label="주 메뉴">
+    <a href="service.html">서비스 소개</a>
+    <a href="join.html">체험 및 참여</a>
+  </nav>
 </header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="메뉴">
+  <button class="close" type="button" aria-label="메뉴 닫기">×</button>
+  <nav>
+    <a href="./" aria-current="page">마음그림 소개</a>
+    <a href="service.html">서비스 소개</a>
+    <a href="join.html">체험 및 참여</a>
+  </nav>
+  <div class="sub-links">
+    <a href="https://chany-studio.github.io/maeumgrim/book/">그림책 영상</a>
+    <a href="https://chany-studio.github.io/maeumgrim/demo/">시연 영상</a>
+    <a href="https://chany-studio.github.io/maeumgrim/app/">체험 화면 · 그림책 AR</a>
+    <a href="https://chany-studio.github.io/maeumgrim/books/">마음별 추천 그림책</a>
+  </div>
+</div>
 
 <main>
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">그림책 기반 유아 정서소통 서비스</span>
-        <h1>아이의 마음을 그림으로,<br><em>부모의 이해를 대화로</em></h1>
-        <p class="sub">그림책과 미술활동, AI가 만나 아이의 마음을 듣고 부모와 이어 주는 정서소통 서비스입니다.</p>
-        <ul class="tags">
-          <li>그림책</li><li>마음색</li><li>AI 대화</li><li>AR</li><li>부모코칭</li>
-        </ul>
-        <div class="btns">
-          <a class="btn" href="service.html">서비스 알아보기</a>
-          <a class="btn ghost" href="join.html">체험해 보기</a>
-        </div>
-      </div>
-      <div class="logo-card">
-        <img src="assets/img/logo.png" alt="마음그림 AI 로고. 벌새 루미와 나무 로봇 토리가 펼친 그림책 양옆에 있어요." width="920" height="425">
-      </div>
+    <h1>아이의 마음을 그림으로,<br>부모의 이해를 대화로</h1>
+    <p class="sub">그림책과 미술활동, AI가 만나 아이의 마음을 듣고 부모와 이어 주는 정서소통 서비스입니다.</p>
+    <a class="pill" href="service.html">서비스 알아보기</a>
+    <div class="scene">
+<svg class="land" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path d="M0 330 C 260 300 480 318 720 312 C 960 306 1190 296 1440 322 L1440 520 L0 520Z" fill="#E6F0E0"/>
+  <path d="M0 236 C 120 250 260 290 380 300 C 500 350 600 380 690 392 L 690 520 L0 520Z" fill="#D3E7C6"/>
+  <path d="M1440 196 C 1320 214 1180 262 1060 300 C 940 350 840 380 750 392 L 750 520 L1440 520Z" fill="#D3E7C6"/>
+  <path d="M0 300 C 200 330 420 400 640 440 L 640 520 L 0 520Z" fill="#BFDCB0"/>
+  <path d="M1440 300 C 1240 330 1020 400 800 440 L 800 520 L 1440 520Z" fill="#BFDCB0"/>
+  <path d="M698 318 L742 318 C 820 380 930 450 1060 520 L380 520 C 510 450 620 380 698 318Z" fill="#FCF4E8"/>
+  <path d="M698 318 C 640 380 560 440 470 520" stroke="#EADBC6" stroke-width="2" fill="none"/>
+  <path d="M742 318 C 800 380 880 440 970 520" stroke="#EADBC6" stroke-width="2" fill="none"/>
+  <g fill="#8DC4AE"><circle cx="560" cy="336" r="18"/><circle cx="880" cy="336" r="18"/><circle cx="430" cy="300" r="30"/><circle cx="1010" cy="300" r="30"/><circle cx="150" cy="252" r="42"/><circle cx="1300" cy="226" r="48"/></g>
+  <g fill="#6FAE98"><circle cx="575" cy="346" r="12"/><circle cx="865" cy="346" r="12"/><circle cx="450" cy="314" r="20"/><circle cx="990" cy="314" r="20"/><circle cx="176" cy="270" r="28"/><circle cx="1272" cy="246" r="30"/></g>
+  <g stroke="#B08A68" stroke-width="3" stroke-linecap="round"><path d="M567 352v14"/><path d="M873 352v14"/><path d="M440 326v24"/><path d="M1000 326v24"/><path d="M162 290v34"/><path d="M1286 272v38"/></g>
+  <g fill="#F2A7B9"><circle cx="300" cy="430" r="5"/><circle cx="356" cy="468" r="5"/><circle cx="96" cy="400" r="5"/><circle cx="1120" cy="450" r="5"/><circle cx="1350" cy="412" r="5"/><circle cx="610" cy="402" r="4"/></g>
+  <g fill="#F5CF72"><circle cx="250" cy="470" r="5"/><circle cx="150" cy="452" r="5"/><circle cx="1180" cy="480" r="5"/><circle cx="1290" cy="458" r="5"/><circle cx="840" cy="404" r="4"/></g>
+  <g fill="none" stroke="#7DB89F" stroke-width="2" stroke-linecap="round"><path d="M500 470c4-10 8-14 14-16"/><path d="M930 476c-4-10-8-14-14-16"/><path d="M60 486c4-10 8-14 14-16"/><path d="M1380 488c-4-10-8-14-14-16"/></g>
+</svg>
+
+<img class="ch m-hide" src="assets/img/chars/p04_3.webp" alt="도토리 바구니를 든 다람이" style="left:3%;bottom:36px;height:190px">
+<img class="ch" src="assets/img/chars/p02_1.webp" alt="숲으로 걸어가는 포포" style="left:17%;bottom:26px;height:230px">
+<img class="ch m-hide" src="assets/img/chars/p07_lumi.webp" alt="날아가는 루미" style="right:29%;bottom:250px;height:104px">
+<img class="ch" src="assets/img/chars/tori.webp" alt="손을 흔드는 토리" style="right:17%;bottom:30px;height:226px">
+<img class="ch m-hide" src="assets/img/chars/p11_12.webp" alt="도토리 목걸이를 든 다람이" style="right:3%;bottom:50px;height:172px">
+</div>
+  </section>
+
+  <section class="sec white">
+    <h2>마음그림 AI는 이렇게 이어져요</h2>
+    <div class="cols">
+      <div class="col"><div class="art"><img src="assets/img/chars/p07_lumi.webp" alt="벌새 루미" loading="lazy"></div><h3>루미와 그림책 읽기</h3><p>루미와 함께 《포포의 마음색 일기》를 읽고, 포포와 다람이의 마음을 이야기하며 아이도 자기 마음을 꺼내 봅니다.</p></div>
+      <div class="col"><div class="art"><img src="assets/img/chars/tori.webp" alt="나무 로봇 토리" loading="lazy"></div><h3>토리와 마음색 그리기</h3><p>토리가 오늘의 마음색을 물으면 아이가 색을 골라 그림으로 그립니다. 그림과 아이가 한 말은 마음그림 기록으로 남습니다.</p></div>
+      <div class="col"><div class="art"><img src="assets/img/chars/p12_13.webp" alt="활짝 웃는 포포" loading="lazy"></div><h3>부모와 마음 나누기</h3><p>부모는 아이의 그림과 대화 TIP을 보며 아이의 마음을 이해하고, 공감하는 대화를 이어 갑니다.</p></div>
     </div>
   </section>
 
-  <section class="band-paper">
-    <div class="wrap intro">
-      <div>
-        <span class="eyebrow">마음그림 AI를 소개합니다</span>
-        <h2>아이의 마음에는<br>저마다의 색이 있습니다</h2>
-      </div>
-      <div>
-        <p class="lead">아이는 자기 마음을 말로 다 설명하기 어려울 때가 있습니다.</p>
-        <p>기쁨, 슬픔, 화남, 걱정, 서운함. 유아는 여러 감정을 겪지만 그 마음을 말로 충분히 풀어내기는 쉽지 않습니다.</p>
-        <p>마음그림 AI는 그림책 속 친구들의 이야기를 따라가며 아이가 자기 감정을 알아차리고, 색과 그림으로 표현하도록 돕는 AI 기반 정서소통 서비스입니다.</p>
-        <p>마음친구 루미와 토리가 아이의 이야기를 듣고 그림 활동을 안내합니다. 아이가 그린 그림과 직접 들려준 이야기는 마음그림 기록으로 남아 부모에게 전해집니다. 부모는 그 기록과 대화 TIP을 보며 아이의 마음을 이해하고 공감하는 대화를 이어 갑니다.</p>
-        <p class="quote">그림책에서 시작된 작은 대화가 아이와 부모의 마음을 이어 줍니다.</p>
-      </div>
+  <section class="quote">
+    <p>그림책에서 시작된 작은 대화가 아이와 부모의 마음을 이어 줍니다.</p>
+  </section>
+
+  <section class="sec white">
+    <h2>아이의 마음에는<br>저마다의 색이 있습니다</h2>
+    <div class="prose">
+      <p>기쁨, 슬픔, 화남, 걱정, 서운함. 유아는 여러 감정을 겪지만 그 마음을 말로 충분히 풀어내기는 쉽지 않습니다.</p>
+      <p>마음그림 AI는 그림책 속 친구들의 이야기를 따라가며 아이가 자기 감정을 알아차리고, 색과 그림으로 표현하도록 돕는 AI 기반 정서소통 서비스입니다.</p>
+      <p>마음친구 루미와 토리가 아이의 이야기를 듣고 그림 활동을 안내합니다. 아이가 그린 그림과 직접 들려준 이야기는 마음그림 기록으로 남아 부모에게 전해집니다.</p>
     </div>
   </section>
 
-  <section class="band-sage" id="philosophy">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">교육철학</span>
-        <h2>마음그림 AI가 지키는 네 가지</h2>
-      </div>
-      <div class="grid g2">
-        <article class="card">
-          <span class="num">1</span>
-          <h3>아이의 마음을 존중합니다</h3>
-          <p>감정에는 정답이 없습니다. 아이가 고른 색과 그림을 평가하거나 특정 감정으로 단정하지 않고, 아이가 들려주는 이야기를 그대로 존중합니다.</p>
-        </article>
-        <article class="card">
-          <span class="num">2</span>
-          <h3>그림책에서 대화를 시작합니다</h3>
-          <p>그림책 속 인물의 감정을 이해하고 자기 경험과 이어 보면서, 감정을 알아차리고 표현할 기회를 넓힙니다.</p>
-        </article>
-        <article class="card">
-          <span class="num">3</span>
-          <h3>AI는 소통을 돕는 도구입니다</h3>
-          <p>AI는 아이의 이야기를 듣고 표현 활동을 거드는 보조 도구입니다. 부모와 교사의 역할을 대신하지 않습니다.</p>
-        </article>
-        <article class="card">
-          <span class="num">4</span>
-          <h3>부모와 아이가 함께 자랍니다</h3>
-          <p>아이의 그림과 이야기를 부모와 나누고, 공감과 이해를 바탕으로 한 대화를 돕습니다.</p>
-        </article>
-      </div>
+  <section class="sec cream">
+    <h2>마음그림 AI가 지키는 네 가지</h2>
+    <div class="cols four">
+      <div class="col"><span class="num">1</span><h3>아이의 마음을 존중합니다</h3><p>감정에는 정답이 없습니다. 아이가 고른 색과 그림을 평가하거나 특정 감정으로 단정하지 않습니다.</p></div>
+      <div class="col"><span class="num">2</span><h3>그림책에서 대화를 시작합니다</h3><p>그림책 속 인물의 감정을 자기 경험과 이어 보며 감정을 알아차리고 표현할 기회를 넓힙니다.</p></div>
+      <div class="col"><span class="num">3</span><h3>AI는 소통을 돕는 도구입니다</h3><p>AI는 아이의 표현 활동을 거드는 보조 도구입니다. 부모와 교사의 역할을 대신하지 않습니다.</p></div>
+      <div class="col"><span class="num">4</span><h3>부모와 아이가 함께 자랍니다</h3><p>아이의 그림과 이야기를 부모와 나누고, 공감과 이해를 바탕으로 한 대화를 돕습니다.</p></div>
     </div>
   </section>
 
-  <section class="band-paper" id="friends">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">마음친구</span>
-        <h2>루미와 토리를 소개합니다</h2>
-        <p>루미와 토리는 부모를 대신하는 존재가 아니라, 아이가 마음을 꺼내 보이도록 곁에서 돕는 친구입니다.</p>
-      </div>
-      <div class="grid g2">
-        <article class="card friend">
-          <div class="pic"><img src="assets/img/lumi.png" alt="벌새 루미" width="437" height="291"></div>
-          <div>
-            <small>마음을 들어 주는 벌새 친구</small>
-            <h3>루미</h3>
-            <p>그림책 이야기를 들려주고, 아이가 등장인물의 감정을 이해하도록 돕습니다. 아이가 자기 경험과 마음을 편하게 말할 수 있도록 묻고 귀 기울입니다.</p>
-          </div>
-        </article>
-        <article class="card friend">
-          <div class="pic white"><img src="assets/img/tori.png" alt="나무 로봇 토리" width="197" height="245"></div>
-          <div>
-            <small>마음을 그림으로 표현하도록 돕는 친구</small>
-            <h3>토리</h3>
-            <p>아이가 오늘의 마음색을 고르고 그림을 그리도록 안내합니다. 완성한 그림에 담긴 이야기를 듣고 마음그림 기록으로 이어 줍니다.</p>
-          </div>
-        </article>
-      </div>
+  <section class="sec white">
+    <h2>마음친구 루미와 토리</h2>
+    <p class="lead">루미와 토리는 부모를 대신하는 존재가 아니라, 아이가 마음을 꺼내 보이도록 곁에서 돕는 친구입니다.</p>
+    <div class="cols two big">
+      <div class="col"><div class="art"><img src="assets/img/chars/p10_11.webp" alt="벌새 루미" loading="lazy"></div><h3>루미</h3><span class="say">마음을 들어 주는 벌새 친구</span><p>그림책 이야기를 들려주고, 아이가 등장인물의 감정을 이해하도록 돕습니다. 아이가 자기 경험과 마음을 편하게 말할 수 있도록 묻고 귀 기울입니다.</p></div>
+      <div class="col"><div class="art"><img src="assets/img/chars/tori.webp" alt="나무 로봇 토리" loading="lazy"></div><h3>토리</h3><span class="say">마음을 그림으로 표현하도록 돕는 친구</span><p>아이가 오늘의 마음색을 고르고 그림을 그리도록 안내합니다. 완성한 그림에 담긴 이야기를 듣고 마음그림 기록으로 이어 줍니다.</p></div>
     </div>
   </section>
 
-  <section class="band-sage" id="background">
-    <div class="wrap intro">
-      <div>
-        <span class="eyebrow">개발 배경</span>
-        <h2>유아교육 현장에서<br>시작했습니다</h2>
-      </div>
-      <div>
-        <p>마음그림 AI는 오랜 유아교육 현장 경험과 그림책·미술교육 활동을 바탕으로 기획했습니다.</p>
-        <p>유아의 정서 발달과 부모·자녀 사이의 소통을 돕는 교육 방법에 AI와 디지털 기술을 더해, 가정과 유아교육기관에서 함께 쓸 수 있는 서비스로 개발하고 있습니다.</p>
-        <p>지금은 시제품을 만들고 현장에서 확인하는 단계입니다. 기능별로 어디까지 준비됐는지는 <a href="service.html#features">서비스 소개</a>에 표시해 두었습니다.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band-teal">
-    <div class="wrap next">
-      <div>
-        <h2>그림책에서 부모와의 대화까지</h2>
-        <p style="color:#D6EBE4;margin-top:10px">여섯 단계로 이어지는 마음그림 AI의 흐름을 살펴보세요.</p>
-      </div>
-      <a class="btn" href="service.html">서비스 소개 보기</a>
-    </div>
+  <section class="quote">
+    <p>유아교육 현장에서 시작했습니다</p>
+    <small>마음그림 AI는 오랜 유아교육 현장 경험과 그림책·미술교육 활동을 바탕으로 기획했습니다. 유아의 정서 발달과 부모·자녀 사이의 소통을 돕는 교육 방법에 AI와 디지털 기술을 더해, 가정과 유아교육기관에서 함께 쓸 수 있는 서비스로 개발하고 있습니다. 지금은 시제품을 만들고 현장에서 확인하는 단계입니다.</small>
+    <a class="pill" href="service.html#features">개발 현황 보기</a>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div><b>마음그림 AI</b><br>운영 영유아교육개발 리한<br>유아교육 · 그림책 · 미술교육 · AI 기반 부모코칭</div>
-    <div>2026 모두의 창업 시제품<br>문의 연락처는 확인 후 게시합니다.</div>
+<footer class="foot">
+  <div>
+    <img class="wm" src="assets/img/wordmark.png" alt="마음그림 AI" width="485" height="96">
+    운영 영유아교육개발 리한 · 유아교육 · 그림책 · 미술교육 · AI 기반 부모코칭<br>
+    2026 모두의 창업 시제품 · 문의 연락처는 확인 후 게시합니다.
   </div>
+  <nav aria-label="바닥 메뉴">
+    <a href="./">마음그림 소개</a>
+    <a href="service.html">서비스 소개</a>
+    <a href="join.html">체험 및 참여</a>
+  </nav>
 </footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
